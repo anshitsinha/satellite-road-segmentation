@@ -157,3 +157,7 @@ For questions or feedback, please open an issue on GitHub.
 ---
 
 **Note**: This project was developed and trained on Kaggle with dual Tesla T4 GPUs.
+
+---
+
+Case study: [anshit.is-a.dev/works/satellite-road-segmentation](https://anshit.is-a.dev/works/satellite-road-segmentation) · Built by [Anshit Sinha](https://anshit.is-a.dev)
